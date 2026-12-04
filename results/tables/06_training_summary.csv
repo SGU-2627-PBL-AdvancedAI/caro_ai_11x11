@@ -1,0 +1,6 @@
+timestamp,run_name,start_ep,end_ep,episodes_run,train_time_min,best_score,best_win_rate,device,gpu_name,vram_gb,cpu_info,ram_gb
+2026-11-25 14:07:22,06_vs_lv2_soft,1,3500,3500,47.39,0.325,0.325,cpu,None (CPU only),0.0,x86_64,12.67
+2026-11-25 14:41:45,06_vs_lv2_med,1,3000,3000,34.36,0.425,0.425,cpu,None (CPU only),0.0,x86_64,12.67
+2026-11-25 15:46:58,06_vs_lv2,1,4000,4000,61.0,0.05,0.0,cpu,None (CPU only),0.0,x86_64,12.67
+2026-11-25 16:40:38,06_selfplay,1,3000,3000,47.25,0.4875,0.975,cpu,None (CPU only),0.0,x86_64,12.67
+2026-12-04 04:43:50,06_vs_lv1_sparse,1,3000,3000,98.28,1.0,1.0,cpu,None (CPU only),0.0,x86_64,12.67
