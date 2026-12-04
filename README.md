@@ -1,11 +1,7 @@
-# Caro AI 11×11 — Multi-Level Game AI & Benchmark Suite
+# Caro AI 11×11 — Multi-Level Game AI
 
-[![CI](https://github.com/SGU-2627-PBL-AdvancedAI/caro_ai_11x11/actions/workflows/ci.yml/badge.svg)](https://github.com/SGU-2627-PBL-AdvancedAI/caro_ai_11x11/actions/workflows/ci.yml)
-![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-2.0%2B-EE4C2C?logo=pytorch&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-1.39%2B-FF4B4B?logo=streamlit&logoColor=white)
 
-Hệ thống AI đa cấp độ cho trò chơi **Caro / Free Gomoku 11×11**, bao gồm game engine chuẩn hóa, **7 tác tử AI** (từ *Random* đến *AlphaGo-inspired Hybrid PUCT-MCTS*), khung giải đấu đa tiến trình (4.520 ván kèm thống kê Elo/CI95 và 03 nghiên cứu Ablation), 08 Notebook tái lập thực nghiệm và ứng dụng Web **Streamlit** hỗ trợ giải thích nước đi (XAI).
+Hệ thống AI đa cấp độ cho trò chơi **Caro 11×11**, bao gồm game engine chuẩn hóa, **7 tác tử AI** (từ *Random* đến *AlphaGo-inspired Hybrid PUCT-MCTS*), khung giải đấu đa tiến trình (4.520 ván kèm thống kê Elo/CI95 và 03 nghiên cứu Ablation), 08 Notebook tái lập thực nghiệm và ứng dụng Web **Streamlit** hỗ trợ giải thích nước đi (XAI).
 
 ---
 
